@@ -1,55 +1,76 @@
 # Nuno Fernandes
 
-💻 **Full-Stack Engineer** | Specializing in **Python, Django & React Ecosystems** | Open to **Full Remote EU Opportunities**
+**Full-Stack & Mobile Engineer** | **React, Next.js, React Native & Python/Django** | Open to **Full Remote EU Opportunities**
 
-I am a Full-Stack Engineer focused on building robust, scalable web applications and tooling. With a strong background in structural design, complex architectures, and data management, I specialize in bridging the gap between clean backend logic and responsive frontend experiences.
+I build robust, scalable web and mobile applications and developer tooling, bridging clean backend logic and responsive frontend experiences.
 
-Equipped with a decennial background in industrial engineering and project management, I bring a high level of rigor, autonomy, and production-ready discipline to remote engineering teams across Europe.
+Ten years in automotive engineering (Renault, via Bertrandt) give me a high level of rigor, autonomy and production-ready discipline.
 
-📍 Based in **Portugal** (WET / UTC+0) — Working with 100% Full Remote contracts for French & European companies.
+📍 Based in **Portugal** (WET / UTC+0)
+
+**Available immediately** for full remote contracts (Freelance/B2B or EOR/Portage Salarial) with French & European companies
+
+[Malt](https://www.malt.fr/profile/nunofernandes) · [Email](mailto:n.fernandes.contact@gmail.com)
+
+<br>
 
 ---
+
+<br>
+
+## 📦 Featured: rxarch
+
+[![npm](https://img.shields.io/npm/v/rxarch.svg)](https://www.npmjs.com/package/rxarch)
+[![CI](https://github.com/NunoFernandesSa/rxarch/actions/workflows/ci.yml/badge.svg)](https://github.com/NunoFernandesSa/rxarch/actions/workflows/ci.yml)
+
+A CLI that scaffolds consistent feature modules and components for React, Next.js and React Native.
+
+```bash
+npx rxarch init
+npx rxarch mod auth
+```
+
+[Repository](https://github.com/NunoFernandesSa/rxarch) · [npm](https://www.npmjs.com/package/rxarch)
+
+<br>
+
+---
+
+<br>
 
 ## 🚀 Tech Stack
 
-**Languages, Frameworks & Tools**
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,kotlin,androidstudio,python,django,postgres,mysql,prisma,tailwind,docker,git,figma,vscode" alt="TypeScript, React, Next.js, Kotlin, Android Studio, Python, Django, PostgreSQL, MySQL, Prisma, Tailwind, Docker, Git, Figma, VS Code" />
 
-<img src="https://skillicons.dev/icons?i=python,django,nextjs,react,ts,postgres,mysql,prisma,git,docker,figma,vscode,tailwind" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
 
-**Core Engineering Skills:** Scalable Architecture Design, Headless CMS Integration (Strapi), RESTful APIs, State Management, Relational Databases, Clean Code Practices (SOLID).
+<br>
+
+**Core Engineering Skills:** Scalable Architecture Design, Headless CMS Integration (Strapi), RESTful APIs, State Management, Relational Databases, Clean Code (SOLID).
+
+<br>
 
 ---
+
+<br>
 
 ## 🌱 Currently Building & Delivering
 
-- 🛠️ **M-Motors:** A fully dematerialized Web App for vehicle fleet management built with **Next.js & Django**.
-- 🚀 **SaaS Waitlist Generator:** A production-ready SaaS built to generate optimized landing pages dynamically.
-- ⚽ **Azias FC Platform:** Crafting a modern, high-performance Jamstack web application using **Next.js & Strapi (Headless CMS)**.
-- 🗺️ **Minho Local Producers Map:** Developing a regional mapping and geolocalized routing platform for local businesses in Northern Portugal.
-- 🤝 **Available immediately** for Full Remote contracts (Freelance/B2B or EOR/Portage Salarial) across the EU.
+- ⚽ **Azias FC Platform:** a high-performance Jamstack app built with **Next.js & Supabase**.
+- 🗺️ **Minho Local Producers Map:** a mapping and routing platform for local businesses in Northern Portugal.
+
+<br>
 
 ---
+
+<br>
 
 ## 🌍 Languages
 
-- 🇵🇹 **Portuguese** — Native
-- 🇫🇷 **French** — Bilingual (C2)
-- 🇬🇧 **English** — Professional (B2)
-- 🇪🇸 **Spanish** — Advanced (C1)
+🇵🇹 Portuguese (Native) · 🇫🇷 French (C2) · 🇪🇸 Spanish (C1) · 🇬🇧 English (B2)
+
+<br>
 
 ---
 
-## 🌐 Portfolio & Profiles
-
-👉 [nunofernandes-dev.vercel.app](https://nunofernandes-dev.vercel.app)
-💼 [Find me on Malt]([https://www.malt.fr](https://www.malt.fr/profile/nunofernandes)
-
----
-
-## 🤝 Let's Connect
-
-📧 [n.fernandes.contact@gmail.com](mailto:n.fernandes.contact@gmail.com)
-
----
-
-"Engineered to code, built to scale. Let's build something impactful together."
+*"Engineered to code, built to scale. Let's build something impactful together."*
