@@ -10,7 +10,7 @@ Ten years in automotive engineering (Renault, via Bertrandt) give me a high leve
 
 **Available immediately** for full remote contracts (Freelance/B2B or EOR/Portage Salarial) with French & European companies
 
-[Malt](https://www.malt.fr/profile/nunofernandes) · [Email](mailto:n.fernandes.contact@gmail.com)
+[Malt](https://www.malt.fr/profile/nunofernandes) · [Email](mailto:n.fernandes.contact@gmail.com) · [LinkedIn](https://www.linkedin.com/in/nunofernandesdesa)
 
 <br>
 
